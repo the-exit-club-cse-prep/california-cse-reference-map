@@ -8,10 +8,10 @@ How to read each entry: **Type** says what kind of source it is. **Pinpoint** gi
 
 ## Contents
 
-- [Content area 1: Contract Development / Project Planning (25%, K1 to K14)](#content-area-1-contract-development-project-planning)
-- [Content area 2: Schematic Design / Discretionary Approvals (30%, K15 to K32)](#content-area-2-schematic-design-discretionary-approvals)
+- [Content area 1: Contract Development / Project Planning (25%, K1 to K14)](#content-area-1-contract-development--project-planning)
+- [Content area 2: Schematic Design / Discretionary Approvals (30%, K15 to K32)](#content-area-2-schematic-design--discretionary-approvals)
 - [Content area 3: Design Development (15%, K33 to K37)](#content-area-3-design-development)
-- [Content area 4: Construction Documents / Permitting (10%, K38 to K43)](#content-area-4-construction-documents-permitting)
+- [Content area 4: Construction Documents / Permitting (10%, K38 to K43)](#content-area-4-construction-documents--permitting)
 - [Content area 5: Project Bidding and Construction (20%, K44 to K58)](#content-area-5-project-bidding-and-construction)
 
 ## Content area 1: Contract Development / Project Planning
@@ -138,7 +138,7 @@ Free study note: [K5 Contract types](https://theexit.club/study-notes/k5/)
 
 | Type | Reference | Pinpoint |
 |---|---|---|
-| California Architects Board | [CAB Architects Practice Act compilation, April 2026](https://www.cab.ca.gov/docs/publications/architects-practice-act.pdf) | BPC §§5536.22, 5536.25-5536.27, 5588, 16 CCR §160(a) |
+| California Architects Board | [CAB Architects Practice Act compilation, April 2026](https://www.cab.ca.gov/docs/publications/architects-practice-act.pdf) | BPC §§5536.22, 5536.25-5536.27, 5588, 16 CCR §160(a)-(b) |
 | Statute / regulation | [California Code of Civil Procedure: construction-defect outside limits](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CCP&division=&title=2.&part=2.&chapter=3.&article=) | §337.1, §337.15 |
 | Statute / regulation | [California Civil Code §2782.8](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=2782.8) |  |
 | Industry contract reference (AIA) | [AIA B101-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | §2.2, §2.5, §§8.1.1-8.1.3, 8.2, §10.4 |
@@ -173,7 +173,7 @@ Free study note: [K10 Project team responsibilities](https://theexit.club/study-
 | Type | Reference | Pinpoint |
 |---|---|---|
 | Industry contract reference (AIA) | [AIA B101-2017, Owner-Architect Agreement](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | §§3.2.5-3.5, 3.6.6, 4.1.1, 4.2, 5.3, 6.2-6.7 |
-| Industry contract reference (AIA) | [AIA A201-2017, General Conditions](https://help.aiacontracts.com/hc/en-us/articles/1500009802962-Instructions-A201-2017-General-Conditions-of-the-Contract-for-Construction) | §§9.8-9.10 and 12.2.2 |
+| Industry contract reference (AIA) | [AIA A201-2017, General Conditions](https://help.aiacontracts.com/hc/en-us/articles/1500009802962-Instructions-A201-2017-General-Conditions-of-the-Contract-for-Construction) | §§9.8-9.10, 12.2.2 and 12.2.5 |
 | Industry contract reference (AIA) | [AIA G704-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009322461-instructions-g704-2017-certificate-of-substantial-completion) |  |
 
 ### K13. Conflict resolution
@@ -195,7 +195,7 @@ Free study note: [K10 Project team responsibilities](https://theexit.club/study-
 
 | Type | Reference | Pinpoint |
 |---|---|---|
-| Industry contract reference (AIA) | [AIA B101-2017, Owner-Architect Agreement](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | §§1.1-1.2 |
+| Industry contract reference (AIA) | [AIA B101-2017, Owner-Architect Agreement](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | §§1.1-1.2, 3.1.1-3.1.3, 3.2-3.6, 4.2, 5.3 |
 | Industry contract reference (AIA) | [AIA A201-2017, General Conditions](https://help.aiacontracts.com/hc/en-us/articles/1500009802962-Instructions-A201-2017-General-Conditions-of-the-Contract-for-Construction) | §3.10, §4.2.3, Article 8 |
 
 ## Content area 2: Schematic Design / Discretionary Approvals
@@ -246,7 +246,7 @@ About 30% of the exam. 18 Knowledge Statements, K15 to K32. Handbook page 13.
 | Type | Reference | Pinpoint |
 |---|---|---|
 | California Architects Board | [Supplemental source: Wetland Project Permitting Guide (Ventura County)](https://www.cab.ca.gov/cand/cse/ref_mat.shtml) |  |
-| California agency | [California Coastal Act, 2026](https://www.coastal.ca.gov/coastact.pdf) | §§30103 |
+| California agency | [California Coastal Act, 2026](https://www.coastal.ca.gov/coastact.pdf) | PRC §§30103, 30106, 30210-30224, 30230-30253, 30260, 30519, 30600-30603, 30610-30610.2 |
 | California agency | [Water Boards: Water Quality Certification and Wetlands](https://www.waterboards.ca.gov/water_issues/programs/cwa401/) | Section 401 |
 | California agency | [CDFW: Lake and Streambed Alteration Program](https://wildlife.ca.gov/Conservation/Environmental-Review/LSA) |  |
 | California agency | [BCDC jurisdiction](https://www.bcdc.ca.gov/resources/jurisdiction/) |  |
@@ -262,7 +262,7 @@ About 30% of the exam. 18 Knowledge Statements, K15 to K32. Handbook page 13.
 | Type | Reference | Pinpoint |
 |---|---|---|
 | Statute / regulation | [CEQA Guidelines: Title 14, Division 6, Chapter 3](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?contextData=%28sc.Default%29&guid=I95DAAA70D48811DEBC02831C6D6C108E&originationContext=documenttoc&transitionType=Default) | §§15050-15053, 15060-15075, 15082-15097, 15105 |
-| Statute / regulation | [Permit Streamlining Act decision periods](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=65950.) | §65950, Gov. Code §65943 |
+| Statute / regulation | [Permit Streamlining Act decision periods](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=65950.) | Gov. Code §§65950, 65943 |
 | Statute / regulation | [California Government Code §65943](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=65943) |  |
 | California agency | [LCI: General Plan Guidelines](https://lci.ca.gov/planning/general-plan/guidelines/) |  |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) | PDF p.13 |
@@ -284,7 +284,7 @@ Free study note: [K21 CEQA](https://theexit.club/study-notes/k21/)
 
 | Type | Reference | Pinpoint |
 |---|---|---|
-| Statute / regulation | [CEQA Guidelines: Title 14, Division 6, Chapter 3](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?contextData=%28sc.Default%29&guid=I95DAAA70D48811DEBC02831C6D6C108E&originationContext=documenttoc&transitionType=Default) | §§15050-15053, 15060-15075, 15082-15097, 15105, §15268(d), §§15091 |
+| Statute / regulation | [CEQA Guidelines: Title 14, Division 6, Chapter 3](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?contextData=%28sc.Default%29&guid=I95DAAA70D48811DEBC02831C6D6C108E&originationContext=documenttoc&transitionType=Default) | §§15050-15053, 15060-15075, 15082-15097, 15105, §15268(d), §§15091, 15093, 15126.6 |
 | California agency | [LCI: Environmental document submission: supplemental primary source](https://lci.ca.gov/sch/document-submission/) |  |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) | PDF p.13 |
 
@@ -347,7 +347,7 @@ Free study note: [K25 California Building Standards Code](https://theexit.club/s
 | Statute / regulation | [California Retail Food Code: Physical facilities](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=104.&title=&part=7.&chapter=9.&article=) |  |
 | Statute / regulation | [California Retail Food Code: Equipment](https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=HSC&division=104.&title=&part=7.&chapter=7.&article=) |  |
 | Statute / regulation | [California Retail Food Code: Plumbing, water and waste](https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=HSC&division=104.&title=&part=7.&chapter=8.&article=) | Chapter 8 |
-| Statute / regulation | [California Retail Food Code: Plan review](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=104.&title=&part=7.&chapter=13.&article=1.) | Chapter 13, Article 1 |
+| Statute / regulation | [California Retail Food Code: Plan review](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=104.&title=&part=7.&chapter=13.&article=1.) | Chapter 13, Article 1, §114380 |
 | California Building Standards Code (Title 24) | [2025 California Mechanical Code: Exhaust Systems](https://epubs.iapmo.org/2025/CMC/index.html#p=144) | Chapter 5 |
 | California Building Standards Code (Title 24) | [2025 California Plumbing Code: Plumbing Fixtures](https://epubs.iapmo.org/2025/CPC/#p=104) | Chapter 4 |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) | PDF p.13 |
@@ -374,12 +374,12 @@ Free study note: [K28 CALGreen](https://theexit.club/study-notes/k28/)
 | Type | Reference | Pinpoint |
 |---|---|---|
 | California agency | [California Building Standards Commission: 2025 Title 24 California Code Changes](https://www.dgs.ca.gov/BSC/Resources/2025-Title-24-California-Code-Changes) |  |
-| California Building Standards Code (Title 24) | [2025 CALGreen: Nonresidential Mandatory Measures](https://codes.iccsafe.org/content/CAGBC2025P3/chapter-5-nonresidential-mandatory-measures) |  |
-| California Building Standards Code (Title 24) | [2025 CALGreen: Appendix A5](https://codes.iccsafe.org/content/CAGBC2025P3/appendix-a5-nonresidential-voluntary-measures) |  |
+| California Building Standards Code (Title 24) | [2025 CALGreen: Nonresidential Mandatory Measures](https://codes.iccsafe.org/content/CAGBC2025P3/chapter-5-nonresidential-mandatory-measures) | Divisions 5.1-5.5, Sections 5.105 and 5.409 |
+| California Building Standards Code (Title 24) | [2025 CALGreen: Appendix A5](https://codes.iccsafe.org/content/CAGBC2025P3/appendix-a5-nonresidential-voluntary-measures) | Divisions A5.1-A5.6 |
 | California Building Standards Code (Title 24) | [2025 CALGreen: Residential Mandatory Measures](https://codes.iccsafe.org/content/CAGBC2025P3/chapter-4-residential-mandatory-measures) | Chapter 4 |
 | California Building Standards Code (Title 24) | [2025 CALGreen: Administration](https://codes.iccsafe.org/content/CAGBC2025P3/chapter-1-administration) | Chapter 1 |
-| California Building Standards Code (Title 24) | [2025 CALGreen: Green Building (scope)](https://codes.iccsafe.org/content/CAGBC2025P3/chapter-3-green-building) |  |
-| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 3, Nonresidential Mandatory Requirements](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-3-nonresidential-hotel-motel-occupancies-and-covered-processes-mandatory-requirements) | Section 120 |
+| California Building Standards Code (Title 24) | [2025 CALGreen: Green Building (scope)](https://codes.iccsafe.org/content/CAGBC2025P3/chapter-3-green-building) | Sections 301-303 |
+| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 3, Nonresidential Mandatory Requirements](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-3-nonresidential-hotel-motel-occupancies-and-covered-processes-mandatory-requirements) | Section 120.8 |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) | PDF p.13 |
 | Industry contract reference (AIA) | [AIA B101-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) |  |
 
@@ -392,7 +392,7 @@ Free study note: [K28 CALGreen](https://theexit.club/study-notes/k28/)
 | Statute / regulation | [Federal Register: DOJ civil monetary penalty inflation adjustments for 2025](https://www.federalregister.gov/documents/2025/07/03/2025-12494/civil-monetary-penalties-inflation-adjustments-for-2025) |  |
 | California Building Standards Code (Title 24) | [CBC 2025 Chapter 11A](https://codes.iccsafe.org/content/CABC2025P2/chapter-11a-housing-accessibility) |  |
 | California Building Standards Code (Title 24) | [CBC 2025 Chapter 11B](https://codes.iccsafe.org/content/CABC2025P2/chapter-11b-accessibility-to-public-buildings-public-accommodations-commercial-buildings-and-public-housing) |  |
-| Federal agency | [ADA Title III regulations: CAB-listed reference](https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/) | Part 36 |
+| Federal agency | [ADA Title III regulations: CAB-listed reference](https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/) | 28 CFR Part 36 |
 | Federal agency | [DOJ guidance: Title II program access](https://www.ada.gov/topics/title-ii/) |  |
 | Federal agency | [DOJ guidance: Title III barrier removal](https://www.ada.gov/topics/title-iii/) |  |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) |  |
@@ -405,7 +405,7 @@ Free study note: [K28 CALGreen](https://theexit.club/study-notes/k28/)
 |---|---|---|
 | California agency | [BSC: 2025 Part 2 Chapter 11A Housing Accessibility](https://www.dgs.ca.gov/BSC/Resources/2025-Title-24-California-Code-Changes/2025-Part-2-Chapter-11A-Housing-Accessibility) | Chapter 11A |
 | California agency | [DSA: 2025 accessibility code change summary](https://www.dgs.ca.gov/-/media/Divisions/DSA/Publications/access/Code-change-summary-2025.pdf) | Chapter 11B |
-| California agency | [DSA: 2025 CBC Advisory Manual](https://www.dgs.ca.gov/-/media/Divisions/DSA/Publications/access/2025_CBC_Advisory_Manual.pdf) | Chapter 11B |
+| California agency | [DSA: 2025 CBC Advisory Manual](https://www.dgs.ca.gov/-/media/Divisions/DSA/Publications/access/2025_CBC_Advisory_Manual.pdf) | Chapter 11B, Section 11B-202.4 |
 | California Building Standards Code (Title 24) | [CBC 2025 Chapter 11A](https://codes.iccsafe.org/content/CABC2025P2/chapter-11a-housing-accessibility) |  |
 | California Building Standards Code (Title 24) | [CBC 2025 Chapter 11B](https://codes.iccsafe.org/content/CABC2025P2/chapter-11b-accessibility-to-public-buildings-public-accommodations-commercial-buildings-and-public-housing) |  |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) |  |
@@ -452,7 +452,7 @@ Free study note: [K33 Integrating building systems](https://theexit.club/study-n
 | California Building Standards Code (Title 24) | [2025 California Mechanical Code: Exhaust Systems](https://epubs.iapmo.org/2025/CMC/index.html#p=144) | Chapter 5 |
 | California Building Standards Code (Title 24) | [2025 California Plumbing Code: Plumbing Fixtures](https://epubs.iapmo.org/2025/CPC/#p=104) | Chapter 4 |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) |  |
-| Industry contract reference (AIA) | [AIA B101-2017: Owner-Architect Agreement](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) |  |
+| Industry contract reference (AIA) | [AIA B101-2017: Owner-Architect Agreement](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | Sections 3.1.2, 3.1.5, 3.2.5, 3.3 and 3.4 |
 
 ### K34. Evaluating materials
 
@@ -494,7 +494,7 @@ Free study note: [K35 Site hazards](https://theexit.club/study-notes/k35/)
 |---|---|---|
 | Federal agency | [NIST: Building Life Cycle Cost Programs](https://www.nist.gov/services-resources/software/building-life-cycle-cost-programs) |  |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) |  |
-| Industry contract reference (AIA) | [AIA B101-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | Article 6 |
+| Industry contract reference (AIA) | [AIA B101-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | Sections 3.2.5.2, 3.3.2 and Article 6 |
 
 ### K37. California Energy Code
 
@@ -502,13 +502,13 @@ Free study note: [K35 Site hazards](https://theexit.club/study-notes/k35/)
 
 | Type | Reference | Pinpoint |
 |---|---|---|
-| California agency | [California Energy Commission: 2025 Building Energy Efficiency Standards (CEC-400-2025-010-F)](https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf) | Part 1 |
+| California agency | [California Energy Commission: 2025 Building Energy Efficiency Standards (CEC-400-2025-010-F)](https://www.energy.ca.gov/sites/default/files/2026-07/CEC-400-2025-010-F.pdf) | Part 1, Sections 10-103 and 10-114 |
 | California agency | [California Energy Commission: 2025 Building Energy Efficiency Standards](https://www.energy.ca.gov/programs-and-topics/programs/building-energy-efficiency-standards/2025-building-energy-efficiency) |  |
-| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 1, General Provisions](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-1-all-occupancies-general-provisions) |  |
-| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 3, Nonresidential Mandatory Requirements](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-3-nonresidential-hotel-motel-occupancies-and-covered-processes-mandatory-requirements) | Section 120 |
-| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 4, Nonresidential Lighting Mandatory Requirements](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-4-nonresidential-and-hotel-motel-occupancies-mandatory-requirements-for-lighting-systems-and-equipment-and-electrical-power-distribution-systems) | Section 130 |
-| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 5, Nonresidential Performance and Prescriptive Approaches](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-5-nonresidential-and-hotel-motel-occupancies-performance-and-prescriptive-compliance-approaches-for-achieving-energy-efficiency) | Section 140 |
-| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 6, Nonresidential Additions, Alterations and Repairs](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-6-nonresidential-and-hotel-motel-occupancies-additions-alterations-and-repairs) | Section 141 |
+| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 1, General Provisions](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-1-all-occupancies-general-provisions) | Sections 100.0 to 100.2 |
+| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 3, Nonresidential Mandatory Requirements](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-3-nonresidential-hotel-motel-occupancies-and-covered-processes-mandatory-requirements) | Sections 120.0 to 120.10, including 120.5 and 120.8 |
+| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 4, Nonresidential Lighting Mandatory Requirements](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-4-nonresidential-and-hotel-motel-occupancies-mandatory-requirements-for-lighting-systems-and-equipment-and-electrical-power-distribution-systems) | Sections 130.0 to 130.5, including 130.1(d) and 130.4 |
+| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 5, Nonresidential Performance and Prescriptive Approaches](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-5-nonresidential-and-hotel-motel-occupancies-performance-and-prescriptive-compliance-approaches-for-achieving-energy-efficiency) | Sections 140.0 to 140.10, including 140.1, 140.3 and 140.10 |
+| California Building Standards Code (Title 24) | [2025 California Energy Code: Subchapter 6, Nonresidential Additions, Alterations and Repairs](https://codes.iccsafe.org/content/CAEC2025P2/subchapter-6-nonresidential-and-hotel-motel-occupancies-additions-alterations-and-repairs) | Section 141.0, Table 141.0-A |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) |  |
 
 ## Content area 4: Construction Documents / Permitting
@@ -539,7 +539,7 @@ About 10% of the exam. 6 Knowledge Statements, K38 to K43. Handbook page 15.
 | Industry contract reference (AIA) | [AIA C401-2017](https://help.aiacontracts.com/hc/en-us/articles/1500010286421-Summary-C401-2017-Standard-Form-of-Agreement-Between-Architect-and-Consultant) |  |
 | Industry contract reference (AIA) | [AIA B201-2017](https://help.aiacontracts.com/hc/en-us/articles/1500010130741-Instructions-B201-2017-Standard-Form-of-Architect-s-Services-Design-and-Construction-Contract-Administration) |  |
 | Industry contract reference (AIA) | [AIA B203-2017](https://help.aiacontracts.com/hc/en-us/articles/1500010131141-instructions-b203-2017-standard-form-of-architect-s-services-for-site-evaluation-and-project-feasibility) |  |
-| Industry contract reference (AIA) | [AIA A101-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009801582-Instructions-A101-2017-Standard-Form-of-Agreement-Between-Owner-and-Contractor-where-the-basis-of-payment-is-a-Stipulated-Sum) | Articles 3-5 |
+| Industry contract reference (AIA) | [AIA A101-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009801582-Instructions-A101-2017-Standard-Form-of-Agreement-Between-Owner-and-Contractor-where-the-basis-of-payment-is-a-Stipulated-Sum) | Articles 3-5 and 9, Exhibit A |
 
 ### K40. Constructability
 
@@ -561,7 +561,7 @@ Free study note: [K41 Working with regulatory agencies](https://theexit.club/stu
 |---|---|---|
 | California Building Standards Code (Title 24) | [CBC 2025 Chapter 16](https://codes.iccsafe.org/content/CABC2025P2/chapter-16-structural-design) |  |
 | California Building Standards Code (Title 24) | [CBC 2025 Chapter 11B](https://codes.iccsafe.org/content/CABC2025P2/chapter-11b-accessibility-to-public-buildings-public-accommodations-commercial-buildings-and-public-housing) |  |
-| California Building Standards Code (Title 24) | [California Building Code: Administrative requirements](https://codes.iccsafe.org/content/CABC2025P2) | Chapter 1, Section 1 |
+| California Building Standards Code (Title 24) | [California Building Code: Administrative requirements](https://codes.iccsafe.org/content/CABC2025P2) | Chapter 1, Section 1.10.1 |
 | CSE Handbook (PSI for CAB) | [CAB CSE Handbook, April 2026](https://test-takers.psiexams.com/api/content/bulletin/2519) |  |
 | Industry contract reference (AIA) | [AIA B101-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009804902-Instructions-B101-2017-Standard-Form-of-Agreement-Between-Owner-and-Architect) | §§3.1, 3.4-3.5 |
 | Industry contract reference (AIA) | [AIA A201-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009802962-Instructions-A201-2017-General-Conditions-of-the-Contract-for-Construction) | §9.9 |
@@ -640,7 +640,7 @@ Free study note: [K46 Liens & payment protection](https://theexit.club/study-not
 
 | Type | Reference | Pinpoint |
 |---|---|---|
-| Statute / regulation | [California Civil Code: Works of Improvement](https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=CIV&division=4.&title=&part=6.&chapter=&article=) | §8204), §8180), §§8182, 8190), §§8412, 8414), §9356), §9550) |
+| Statute / regulation | [California Civil Code: Works of Improvement](https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=CIV&division=4.&title=&part=6.&chapter=&article=) | §8204, §8180, §§8182, 8190, §§8412, 8414, §9356, §9550 |
 | Statute / regulation | [Civil Code §8444: Notice of nonresponsibility](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=8444) |  |
 | Statute / regulation | [Design professionals lien](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CIV&division=4.&title=2.&part=6.&chapter=3.&article=) | Civil Code §§8300-8319 |
 | CSE Handbook (PSI for CAB) | [CSE Candidate Handbook](https://test-takers.psiexams.com/api/content/bulletin/2519) | PDF p.16 |
@@ -668,7 +668,7 @@ Free study note: [K46 Liens & payment protection](https://theexit.club/study-not
 
 | Type | Reference | Pinpoint |
 |---|---|---|
-| California agency | [HCAI plan review](https://hcai.ca.gov/facilities/building-safety/building-and-construction-projects/plan-review-processes-goals/) | §7-153) |
+| California agency | [HCAI plan review](https://hcai.ca.gov/facilities/building-safety/building-and-construction-projects/plan-review-processes-goals/) | CAC §7-153 |
 | California Building Standards Code (Title 24) | [California Building Code: Administrative requirements](https://codes.iccsafe.org/content/CABC2025P2) | Chapter 1 |
 | California Building Standards Code (Title 24) | [CAB-listed California Administrative Code: DSA structural safety](https://codes.iccsafe.org/content/CAAC2022P1/chapter-4-administrative-regulations-for-the-division-of-the-state-architect-structural-safety-dsa-ss) | Chapter 4 |
 | CSE Handbook (PSI for CAB) | [CSE Candidate Handbook](https://test-takers.psiexams.com/api/content/bulletin/2519) | PDF p.16 |
@@ -718,7 +718,7 @@ Free study note: [K46 Liens & payment protection](https://theexit.club/study-not
 | Type | Reference | Pinpoint |
 |---|---|---|
 | Statute / regulation | [California Code of Civil Procedure: construction-defect outside limits](https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=CCP&division=&title=2.&part=2.&chapter=3.&article=) | §337, §337.1, §337.15 |
-| Statute / regulation | [Latent construction-defect outside period](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=337.15.) | §337.15 |
+| Statute / regulation | [Latent construction-defect outside period](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=337.15.) | CCP §337.15 |
 | CSE Handbook (PSI for CAB) | [CSE Candidate Handbook](https://test-takers.psiexams.com/api/content/bulletin/2519) | PDF p.16 |
 | Industry contract reference (AIA) | [AIA A201-2017](https://help.aiacontracts.com/hc/en-us/articles/1500009802962-Instructions-A201-2017-General-Conditions-of-the-Contract-for-Construction) |  |
 
