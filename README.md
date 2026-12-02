@@ -1,0 +1,119 @@
+# California Supplemental Examination (CSE) reference map
+
+An open reference index for the 2026 California Supplemental Examination (CSE), the California Architects Board (CAB) exam every architect needs for a California license. Not to be confused with computer science and engineering: this CSE is for California architects.
+
+It collects in one place what is otherwise spread across CAB's site, the PSI handbook, Board meeting PDFs and the California codes: the 58 Knowledge Statements with their public legal references, CAB's pass-rate tables as clean CSV, and a tracker of the 2025 to 2027 rule changes.
+
+Maintained by [The Exit Club](https://theexit.club/), a California CSE study site. Last checked December 2, 2026.
+
+## Contents
+
+- [What's in this repository](#whats-in-this-repository)
+- [The exam at a glance](#the-exam-at-a-glance)
+- [The five content areas](#the-five-content-areas)
+- [Official sources](#official-sources)
+- [Free study notes](#free-study-notes)
+- [Corrections and contributions](#corrections-and-contributions)
+- [Independence](#independence)
+- [License](#license)
+
+## What's in this repository
+
+| File | What it is |
+|---|---|
+| [`k1-k58-official-references.md`](k1-k58-official-references.md) | All 58 Knowledge Statements (K1 to K58), grouped by content area, each with its public statutes, regulations, Title 24 code chapters and agency pages |
+| [`data/cab-cse-pass-rates-2018-2026.csv`](data/cab-cse-pass-rates-2018-2026.csv) | CAB's annual CSE pass rates, fiscal years 2018/19 to 2022/23, and 2025/26 by candidate category |
+| [`data/cab-cse-pass-rates-quarterly-2024-2026.csv`](data/cab-cse-pass-rates-quarterly-2024-2026.csv) | CAB's quarterly CSE pass rates, January 2024 to September 2026, with the Board packet PDF for each |
+| [`data/SOURCES.md`](data/SOURCES.md) | Column definitions, every source PDF, and the known gaps in CAB's data |
+| [`oct-2025-concurrent-testing-rule.md`](oct-2025-concurrent-testing-rule.md) | The October 1, 2025 rule that lets candidates take the CSE before the ARE, the two CAB pages that still say otherwise, and the 2026 and 2027 changes |
+
+## The exam at a glance
+
+| | |
+|---|---|
+| Run by | California Architects Board, delivered by PSI |
+| Format | 100 scored multiple-choice questions plus unscored trial questions, about 3.5 hours |
+| Where | PSI test centers: 20 listed in California and 22 in other states (April 2026 handbook) |
+| Fee | $100 an attempt |
+| After a fail | Wait 90 days, apply again, retake the whole exam |
+| Pass rate | 71% of 1,178 examinees in fiscal year 2025/26 (CAB, November 12, 2026 Board materials) |
+| Since October 1, 2025 | Can be taken before finishing the ARE, AXP or eight years of experience |
+| Who must pass it | Everyone licensed as an architect in California, including architects licensed in other states. CAB: "There is no waiver of this requirement." |
+
+## The five content areas
+
+From the CSE Handbook, April 2026 edition. The handbook calls the weights approximate.
+
+| # | Content area | Weight | Knowledge Statements | Count |
+|---|---|---|---|---|
+| 1 | Contract Development / Project Planning | 25% | K1 to K14 | 14 |
+| 2 | Schematic Design / Discretionary Approvals | 30% | K15 to K32 | 18 |
+| 3 | Design Development | 15% | K33 to K37 | 5 |
+| 4 | Construction Documents / Permitting | 10% | K38 to K43 | 6 |
+| 5 | Project Bidding and Construction | 20% | K44 to K58 | 15 |
+| | **Total** | **100%** | | **58** |
+
+The test plan comes from CAB's 2020 occupational analysis. A new analysis was scheduled to finish by June 30, 2026. No new test plan had been published as of December 2, 2026.
+
+## Official sources
+
+**California Architects Board**
+
+- CSE Handbook, PSI for CAB, April 2026: https://test-takers.psiexams.com/api/content/bulletin/2519
+- CSE Reference Material (CAB's reference list): https://www.cab.ca.gov/cand/cse/ref_mat.shtml
+- CSE Test Plan: https://www.cab.ca.gov/cand/cse/test_plan.shtml
+- Preparing for the Examination: https://www.cab.ca.gov/cand/cse/prepare_cse.shtml
+- CSE Results: https://www.cab.ca.gov/cand/cse/results.shtml
+- Starting the Licensure Process: https://www.cab.ca.gov/cand/become_arch/lic_process.shtml
+- ARE and CSE testing eligibility: https://www.cab.ca.gov/cand/are/eligib.shtml
+- Fees: https://www.cab.ca.gov/cand/become_arch/fees.shtml
+- Reciprocity: https://www.cab.ca.gov/cand/recip/index.shtml
+- Architects Practice Act with regulations, April 1, 2026: https://www.cab.ca.gov/docs/publications/architects-practice-act.pdf
+
+**PSI**
+
+- Book the CSE: https://test-takers.psiexams.com/caarb
+
+**NCARB**
+
+- Fees: https://www.ncarb.org/fees
+- ARE 5.0 pass rates: https://www.ncarb.org/pass-the-are/pass-rates
+
+**Plain-language fact pages** (each cites its CAB, PSI or NCARB source): https://theexit.club/exam-facts/
+
+- Pass rate: https://theexit.club/exam-facts/pass-rate/
+- CSE before the ARE: https://theexit.club/exam-facts/before-the-are/
+- CSE vs. ARE: https://theexit.club/exam-facts/cse-vs-are/
+- What changed in 2025 and 2026: https://theexit.club/exam-facts/changes/
+- Out-of-state architects: https://theexit.club/exam-facts/out-of-state/
+- Cost: https://theexit.club/exam-facts/cost/
+
+## Free study notes
+
+Thirteen of the 58 Knowledge Statements have a free study note, with no account needed, at https://theexit.club/study-notes/. At least one falls in every content area.
+
+| Content area | Free notes |
+|---|---|
+| 1. Contract Development / Project Planning | [K1 Architects Practice Act](https://theexit.club/study-notes/k1/), [K2 Project scope and schedule](https://theexit.club/study-notes/k2/), [K5 Contract types](https://theexit.club/study-notes/k5/), [K10 Project team responsibilities](https://theexit.club/study-notes/k10/) |
+| 2. Schematic Design / Discretionary Approvals | [K21 CEQA](https://theexit.club/study-notes/k21/), [K22 California Coastal Act](https://theexit.club/study-notes/k22/), [K25 California Building Standards Code](https://theexit.club/study-notes/k25/), [K28 CALGreen](https://theexit.club/study-notes/k28/) |
+| 3. Design Development | [K33 Integrating building systems](https://theexit.club/study-notes/k33/), [K35 Site hazards](https://theexit.club/study-notes/k35/) |
+| 4. Construction Documents / Permitting | [K41 Working with regulatory agencies](https://theexit.club/study-notes/k41/) |
+| 5. Project Bidding and Construction | [K46 Liens and payment protection](https://theexit.club/study-notes/k46/), [K56 Observation, submittals and RFIs](https://theexit.club/study-notes/k56/) |
+
+## Corrections and contributions
+
+CAB updates its pages and regulations without much notice, so corrections are welcome.
+
+1. **Open an issue** with the file and line, what's wrong, and a link to the official source (CAB, PSI, NCARB, leginfo.legislature.ca.gov, a state agency or the code publisher). For a pass-rate figure, give the Board packet PDF and page number.
+2. **Or open a pull request.** Keep it to public citations and official data. Please don't add study note text, practice questions or anything copied from paid materials.
+3. Plain text style: no em dashes or semicolons in prose, so the files stay easy to diff and quote.
+
+Questions that need a ruling on your own eligibility belong with CAB (cab@dca.ca.gov), not here.
+
+## Independence
+
+This is an independent reference. It is not published, endorsed or reviewed by the California Architects Board, the Department of Consumer Affairs, PSI or NCARB. Knowledge Statement wording is quoted from the CSE Handbook. Statutes, regulations and codes are linked at their official or publisher sources and are the controlling text. Nothing here is legal advice, and nothing here predicts or guarantees an exam result. If anything here differs from CAB, CAB is right.
+
+## License
+
+Data tables and any code: MIT. Documentation: CC BY 4.0. See [LICENSE](LICENSE). Official documents linked from here belong to their publishers and keep their own terms.
