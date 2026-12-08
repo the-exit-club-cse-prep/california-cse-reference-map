@@ -4,7 +4,7 @@ An open reference index for the 2026 California Supplemental Examination (CSE), 
 
 It collects in one place what is otherwise spread across CAB's site, the PSI handbook, Board meeting PDFs and the California codes: the 58 Knowledge Statements with their public legal references, CAB's pass-rate tables as clean CSV, and a tracker of the 2025 to 2027 rule changes.
 
-Maintained by [The Exit Club](https://theexit.club/), a California CSE study site. Last checked December 2, 2026.
+Maintained by [The Exit Club](https://theexit.club/), an independent California CSE study guide written by California architects. Last checked December 7, 2026.
 
 ## Contents
 
@@ -12,7 +12,8 @@ Maintained by [The Exit Club](https://theexit.club/), a California CSE study sit
 - [The exam at a glance](#the-exam-at-a-glance)
 - [The five content areas](#the-five-content-areas)
 - [Official sources](#official-sources)
-- [Free study notes](#free-study-notes)
+- [Free study notes, cheat sheet and video walkthroughs](#free-study-notes-cheat-sheet-and-video-walkthroughs)
+- [Channels](#channels)
 - [Corrections and contributions](#corrections-and-contributions)
 - [Independence](#independence)
 - [License](#license)
@@ -53,7 +54,7 @@ From the CSE Handbook, April 2026 edition. The handbook calls the weights approx
 | 5 | Project Bidding and Construction | 20% | K44 to K58 | 15 |
 | | **Total** | **100%** | | **58** |
 
-The test plan comes from CAB's 2020 occupational analysis. A new analysis was scheduled to finish by June 30, 2026. No new test plan had been published as of December 2, 2026.
+The test plan comes from CAB's 2020 occupational analysis. A new analysis was scheduled to finish by June 30, 2026. No new test plan had been published as of December 7, 2026.
 
 ## Official sources
 
@@ -81,24 +82,33 @@ The test plan comes from CAB's 2020 occupational analysis. A new analysis was sc
 
 **Plain-language fact pages** (each cites its CAB, PSI or NCARB source): https://theexit.club/exam-facts/
 
-- Pass rate: https://theexit.club/exam-facts/pass-rate/
-- CSE before the ARE: https://theexit.club/exam-facts/before-the-are/
+- Pass rate: https://theexit.club/exam-facts/pass-rate/ ([video walkthrough](https://www.youtube.com/watch?v=9KgQGQ3Puto))
+- CSE before the ARE: https://theexit.club/exam-facts/before-the-are/ ([video walkthrough](https://www.youtube.com/watch?v=oHsQQyEamH4))
+- Cost and sign-up steps: https://theexit.club/exam-facts/cost/ and https://theexit.club/exam-facts/sign-up/ ([video walkthrough](https://www.youtube.com/watch?v=-9RpwewSQDE))
+- CSE steps and fees calculator: https://theexit.club/exam-facts/calculator/
 - CSE vs. ARE: https://theexit.club/exam-facts/cse-vs-are/
 - What changed in 2025 and 2026: https://theexit.club/exam-facts/changes/
 - Out-of-state architects: https://theexit.club/exam-facts/out-of-state/
-- Cost: https://theexit.club/exam-facts/cost/
+- Compare CSE study options: https://theexit.club/compare/
 
-## Free study notes
+## Free study notes, cheat sheet and video walkthroughs
 
-Thirteen of the 58 Knowledge Statements have a free study note, with no account needed, at https://theexit.club/study-notes/. At least one falls in every content area.
+Thirteen of the 58 Knowledge Statements have a free written study note, audio recording, flashcards, practice quiz and YouTube video walkthrough, with no account needed, at https://theexit.club/study-notes/. A printable 6-page [2026 California CSE Master Cheat Sheet (PDF)](https://theexit.club/2026-california-cse-master-cheat-sheet.pdf) and a free 35-question [PSI-style practice exam simulator](https://theexit.club/exam-simulator/) are open too.
 
-| Content area | Free notes |
+| Content area | Free study notes and video walkthroughs |
 |---|---|
-| 1. Contract Development / Project Planning | [K1 Architects Practice Act](https://theexit.club/study-notes/k1/), [K2 Project scope and schedule](https://theexit.club/study-notes/k2/), [K5 Contract types](https://theexit.club/study-notes/k5/), [K10 Project team responsibilities](https://theexit.club/study-notes/k10/) |
-| 2. Schematic Design / Discretionary Approvals | [K21 CEQA](https://theexit.club/study-notes/k21/), [K22 California Coastal Act](https://theexit.club/study-notes/k22/), [K25 California Building Standards Code](https://theexit.club/study-notes/k25/), [K28 CALGreen](https://theexit.club/study-notes/k28/) |
-| 3. Design Development | [K33 Integrating building systems](https://theexit.club/study-notes/k33/), [K35 Site hazards](https://theexit.club/study-notes/k35/) |
-| 4. Construction Documents / Permitting | [K41 Working with regulatory agencies](https://theexit.club/study-notes/k41/) |
-| 5. Project Bidding and Construction | [K46 Liens and payment protection](https://theexit.club/study-notes/k46/), [K56 Observation, submittals and RFIs](https://theexit.club/study-notes/k56/) |
+| 1. Contract Development / Project Planning | [K1 Architects Practice Act](https://theexit.club/study-notes/k1/) ([video](https://www.youtube.com/watch?v=T2ulxXpJf30)), [K2 Project scope and schedule](https://theexit.club/study-notes/k2/) ([video](https://www.youtube.com/watch?v=fVwqICSlUmk)), [K5 Contract types](https://theexit.club/study-notes/k5/) ([video](https://www.youtube.com/watch?v=_7SSQHeNy2s)), [K10 Project team responsibilities](https://theexit.club/study-notes/k10/) ([video](https://www.youtube.com/watch?v=OujXMO17DKQ)) |
+| 2. Schematic Design / Discretionary Approvals | [K21 CEQA](https://theexit.club/study-notes/k21/) ([video](https://www.youtube.com/watch?v=REZqvdWPHsU)), [K22 California Coastal Act](https://theexit.club/study-notes/k22/) ([video](https://www.youtube.com/watch?v=9N8ZUAjNKTA)), [K25 California Building Standards Code](https://theexit.club/study-notes/k25/) ([video](https://www.youtube.com/watch?v=cyS83BmgnKM)), [K28 CALGreen](https://theexit.club/study-notes/k28/) ([video](https://www.youtube.com/watch?v=x8QJp5ZVZ1w)) |
+| 3. Design Development | [K33 Integrating building systems](https://theexit.club/study-notes/k33/) ([video](https://www.youtube.com/watch?v=cWiU_0_NgiM)), [K35 Site hazards](https://theexit.club/study-notes/k35/) ([video](https://www.youtube.com/watch?v=OgEW5tPrk3I)) |
+| 4. Construction Documents / Permitting | [K41 Working with regulatory agencies](https://theexit.club/study-notes/k41/) ([video](https://www.youtube.com/watch?v=Fm90lbw0Qb4)) |
+| 5. Project Bidding and Construction | [K46 Liens and payment protection](https://theexit.club/study-notes/k46/) ([video](https://www.youtube.com/watch?v=Mrf4k8Vytbw)), [K56 Observation, submittals and RFIs](https://theexit.club/study-notes/k56/) ([video](https://www.youtube.com/watch?v=hJQMM2XSyqY)) |
+
+## Channels
+
+- Website and free study tools: https://theexit.club/
+- YouTube video lessons and exam facts: https://www.youtube.com/@TheExitClub-CSE-Prep
+- LinkedIn: https://www.linkedin.com/company/the-exit-club-cse/
+- Reddit CSE study notes: https://www.reddit.com/user/TheExitClub-CSE-Prep/
 
 ## Corrections and contributions
 
