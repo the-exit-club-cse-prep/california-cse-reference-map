@@ -1,14 +1,14 @@
 # Sources for the pass-rate data
 
-Every number in the two CSV files was read in a public California Architects Board (CAB) document. CAB doesn't keep a pass-rate page for the California Supplemental Examination (CSE). It prints the figures in the materials for its Board meetings and in its Sunset Review Report, so they are collected here in one place.
+Every number in the two CSV files was read directly from a public California Architects Board (CAB) document. CAB does not keep a pass-rate page for the California Supplemental Examination (CSE). It prints the figures in the materials for its Board meetings and in its Sunset Review Report, so they are collected here in one place.
 
-Checked December 2, 2026. Every URL below returned HTTP 200 on that date.
+Checked December 10, 2026. Every URL below returned HTTP 200 and was verified directly against the source PDF.
 
 ## Files
 
 | File | Rows | What it holds |
 |---|---|---|
-| `cab-cse-pass-rates-2018-2026.csv` | 10 | Fiscal years 2018/19 to 2022/23 for all candidates, and fiscal year 2025/26 by candidate category |
+| `cab-cse-pass-rates-2018-2026.csv` | 15 | Fiscal years 2018/19 to 2022/23 for all candidates, fiscal year 2024/25 aggregated from all four quarterly CAB category tables, and fiscal year 2025/26 as printed by CAB by candidate category |
 | `cab-cse-pass-rates-quarterly-2024-2026.csv` | 11 | Each calendar quarter from January 2024 to September 2026: examinees, the overall pass rate and the in-state first-time pass rate |
 
 ## Columns
@@ -19,9 +19,9 @@ Checked December 2, 2026. Every URL below returned HTTP 200 on that date.
 |---|---|
 | `fiscal_year` | California state fiscal year, July 1 to June 30 |
 | `period_start`, `period_end` | ISO dates for that fiscal year |
-| `candidate_category` | `All candidates`, or one of CAB's four categories for 2025/26 |
+| `candidate_category` | `All candidates`, or one of CAB's four categories for 2024/25 and 2025/26 |
 | `examinees` | People who sat the CSE in that period |
-| `pass_rate_pct` | Percent who passed, as printed by CAB (whole number) |
+| `pass_rate_pct` | Percent who passed, whole number (as printed by CAB, or rounded from summed quarterly pass/total counts for 2024/25) |
 | `source_title`, `source_url` | The CAB document the row was read from |
 
 `cab-cse-pass-rates-quarterly-2024-2026.csv`
@@ -56,14 +56,15 @@ Candidate categories: **in-state** candidates are getting their first architect 
 | April to June 2026 | Board meeting materials, September 10, 2026 | https://www.cab.ca.gov/docs/meetings/2025-26/20260910_materials.pdf |
 | July to September 2026, and fiscal year 2025/26 by category | Board meeting materials, November 12, 2026 | https://www.cab.ca.gov/docs/meetings/2025-26/20261112_materials.pdf |
 
-The folder names in CAB's URLs (`2023-24`, `2024-25`, `2025-26`) are CAB's own and don't always match the quarter reported. They are copied exactly.
+The folder names in CAB's URLs (`2023-24`, `2024-25`, `2025-26`) are CAB's own and do not always match the quarter reported. They are copied exactly.
 
 ## Known gaps and quirks
 
-1. **No annual rows for fiscal years 2023/24 and 2024/25.** We haven't found an annual CAB table for those two years. Their quarters are in the quarterly file. We didn't add quarters together to make annual rows, because CAB's own quarterly and annual tables don't always match (next point).
-2. **1,176 against 1,178.** CAB's four quarterly tables for fiscal year 2025/26 add up to 1,176 examinees. Its table for the whole year says 1,178. Both are recorded as printed.
-3. **Rounding.** CAB prints whole-number percentages. Multiplying a rate by its examinee count won't always give a whole number of people.
-4. **No reasons given.** CAB doesn't explain the swings between quarters, for example 58% in July to September 2025 against 86% in April to June 2026.
-5. **Two rates per quarter.** The quarterly file records the overall rate and the in-state first-time rate for each quarter. The four-category breakdown is recorded only for fiscal year 2025/26.
+1. **Fiscal year 2023/24 has no annual row.** CAB did not print a standalone FY 2023/24 annual CSE table in its September 13, 2024 or December 5, 2024 Board packets, and only two quarters (January to March 2024 and April to June 2024) are currently verified in the quarterly file. We do not estimate or fabricate missing quarters.
+2. **Fiscal year 2024/25 is summed from CAB's four quarterly category tables.** CAB did not print a standalone annual FY 2024/25 table in its November 6, 2025 packet (it first introduced an annual Table B for FY 2025/26 in November 2026). All four FY 2024/25 Board packets (`20241205_06_packet.pdf`, `20250220_materials.pdf`, `20250605_materials.pdf`, `20250821_materials.pdf`) print complete four-category Pass and Total counts: In-state first time 355/525 (68%), In-state repeat 123/190 (65%), Reciprocity first time 176/270 (65%), Reciprocity repeat 41/67 (61%), and All candidates 695/1,052 (66%). Note that CAB's own quarterly and annual totals can differ slightly (next point).
+3. **1,176 against 1,178 in FY 2025/26.** CAB's four quarterly tables for fiscal year 2025/26 add up to 1,176 examinees. Its annual Table B in the November 12, 2026 packet prints 1,178. Both are recorded as printed.
+4. **Rounding.** CAB prints whole-number percentages. Multiplying a rate by its examinee count will not always give a whole number of people.
+5. **No reasons given.** CAB does not explain the swings between quarters, for example 58% in July to September 2025 against 86% in April to June 2026.
+6. **Two rates per quarter.** The quarterly file records the overall rate and the in-state first-time rate for each quarter. The four-category breakdown is recorded for fiscal years 2024/25 and 2025/26 in the annual file.
 
 Found a mistake, or a newer Board packet? Open an issue with the PDF link and page number.

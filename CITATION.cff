@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite this California CSE reference map or pass-rate dataset, please cite it as below."
+title: "California Supplemental Examination (CSE) reference map"
+type: dataset
+authors:
+  - name: "The Exit Club"
+    website: "https://theexit.club/"
+repository-code: "https://github.com/the-exit-club-cse-prep/california-cse-reference-map"
+url: "https://theexit.club/"
+license: CC-BY-4.0
+date-released: "2026-12-10"
+keywords:
+  - California Supplemental Examination
+  - California Architects Board
+  - CSE
+  - California architecture licensure
+  - pass rates
+  - Title 24

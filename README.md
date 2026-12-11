@@ -2,9 +2,9 @@
 
 An open reference index for the 2026 California Supplemental Examination (CSE), the California Architects Board (CAB) exam every architect needs for a California license. Not to be confused with computer science and engineering: this CSE is for California architects.
 
-It collects in one place what is otherwise spread across CAB's site, the PSI handbook, Board meeting PDFs and the California codes: the 58 Knowledge Statements with their public legal references, CAB's pass-rate tables as clean CSV, and a tracker of the 2025 to 2027 rule changes.
+It collects in one place what is otherwise spread across CAB's site, the PSI handbook, Board meeting PDFs and the California codes: the 58 Knowledge Statements with their public legal references (in Markdown and JSON), CAB's pass-rate tables as clean CSV, and a tracker of the 2025 to 2027 rule changes.
 
-Maintained by [The Exit Club](https://theexit.club/), an independent California CSE study guide written by California architects. Last checked December 7, 2026.
+Maintained by [The Exit Club](https://theexit.club/), an independent California CSE study guide written by California architects. Last checked December 10, 2026.
 
 ## Contents
 
@@ -23,10 +23,12 @@ Maintained by [The Exit Club](https://theexit.club/), an independent California 
 | File | What it is |
 |---|---|
 | [`k1-k58-official-references.md`](k1-k58-official-references.md) | All 58 Knowledge Statements (K1 to K58), grouped by content area, each with its public statutes, regulations, Title 24 code chapters and agency pages |
-| [`data/cab-cse-pass-rates-2018-2026.csv`](data/cab-cse-pass-rates-2018-2026.csv) | CAB's annual CSE pass rates, fiscal years 2018/19 to 2022/23, and 2025/26 by candidate category |
+| [`k1-k58-official-references.json`](k1-k58-official-references.json) | Machine-readable JSON version of all 58 Knowledge Statements, five content areas and 327 official reference links |
+| [`data/cab-cse-pass-rates-2018-2026.csv`](data/cab-cse-pass-rates-2018-2026.csv) | CAB's annual CSE pass rates for fiscal years 2018/19 to 2022/23, 2024/25 (aggregated from all four quarterly packets) and 2025/26 by candidate category |
 | [`data/cab-cse-pass-rates-quarterly-2024-2026.csv`](data/cab-cse-pass-rates-quarterly-2024-2026.csv) | CAB's quarterly CSE pass rates, January 2024 to September 2026, with the Board packet PDF for each |
 | [`data/SOURCES.md`](data/SOURCES.md) | Column definitions, every source PDF, and the known gaps in CAB's data |
 | [`oct-2025-concurrent-testing-rule.md`](oct-2025-concurrent-testing-rule.md) | The October 1, 2025 rule that lets candidates take the CSE before the ARE, the two CAB pages that still say otherwise, and the 2026 and 2027 changes |
+| [`CITATION.cff`](CITATION.cff) | Standard Citation File Format metadata for citing this reference map and dataset |
 
 ## The exam at a glance
 
@@ -54,7 +56,7 @@ From the CSE Handbook, April 2026 edition. The handbook calls the weights approx
 | 5 | Project Bidding and Construction | 20% | K44 to K58 | 15 |
 | | **Total** | **100%** | | **58** |
 
-The test plan comes from CAB's 2020 occupational analysis. A new analysis was scheduled to finish by June 30, 2026. No new test plan had been published as of December 7, 2026.
+The test plan comes from CAB's 2020 occupational analysis. A new analysis was scheduled to finish by June 30, 2026. No new test plan had been published as of December 10, 2026.
 
 ## Official sources
 
@@ -86,9 +88,13 @@ The test plan comes from CAB's 2020 occupational analysis. A new analysis was sc
 - CSE before the ARE: https://theexit.club/exam-facts/before-the-are/ ([video walkthrough](https://www.youtube.com/watch?v=oHsQQyEamH4))
 - Cost and sign-up steps: https://theexit.club/exam-facts/cost/ and https://theexit.club/exam-facts/sign-up/ ([video walkthrough](https://www.youtube.com/watch?v=-9RpwewSQDE))
 - CSE steps and fees calculator: https://theexit.club/exam-facts/calculator/
-- CSE vs. ARE: https://theexit.club/exam-facts/cse-vs-are/
+- CSE vs. ARE: https://theexit.club/exam-facts/cse-vs-are/ ([video walkthrough](https://www.youtube.com/watch?v=IZVrV-0zcvY))
+- Out-of-state architects and reciprocity: https://theexit.club/exam-facts/out-of-state/ ([video walkthrough](https://www.youtube.com/watch?v=sB95mpJPB_U))
+- Exam day at PSI: https://theexit.club/exam-facts/exam-day/ ([video walkthrough](https://www.youtube.com/watch?v=lDnboDHNbzE))
+- How long to study (4-week plan): https://theexit.club/exam-facts/study-time/ ([video walkthrough](https://www.youtube.com/watch?v=aNMIo_AbdNI))
+- If you fail and 90-day retake rules: https://theexit.club/exam-facts/if-you-fail/ ([video walkthrough](https://www.youtube.com/watch?v=lUVmy_MXAlY))
+- After passing (license and stamp rules): https://theexit.club/exam-facts/after-passing/ ([video walkthrough](https://www.youtube.com/watch?v=PWO_PDXBTn4))
 - What changed in 2025 and 2026: https://theexit.club/exam-facts/changes/
-- Out-of-state architects: https://theexit.club/exam-facts/out-of-state/
 - Compare CSE study options: https://theexit.club/compare/
 
 ## Free study notes, cheat sheet and video walkthroughs
@@ -115,7 +121,7 @@ Thirteen of the 58 Knowledge Statements have a free written study note, audio re
 CAB updates its pages and regulations without much notice, so corrections are welcome.
 
 1. **Open an issue** with the file and line, what's wrong, and a link to the official source (CAB, PSI, NCARB, leginfo.legislature.ca.gov, a state agency or the code publisher). For a pass-rate figure, give the Board packet PDF and page number.
-2. **Or open a pull request.** Keep it to public citations and official data. Please don't add study note text, practice questions or anything copied from paid materials.
+2. **Or open a pull request.** Keep it to public citations and official data. Please do not add study note text, practice questions or anything copied from paid materials.
 3. Plain text style: no em dashes or semicolons in prose, so the files stay easy to diff and quote.
 
 Questions that need a ruling on your own eligibility belong with CAB (cab@dca.ca.gov), not here.
@@ -126,4 +132,4 @@ This is an independent reference. It is not published, endorsed or reviewed by t
 
 ## License
 
-Data tables and any code: MIT. Documentation: CC BY 4.0. See [LICENSE](LICENSE). Official documents linked from here belong to their publishers and keep their own terms.
+Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE](LICENSE). Credit "The Exit Club, California CSE reference map" with a link to this repository. Official documents, statutes, regulations and codes linked from here belong to their publishers and keep their own terms.
